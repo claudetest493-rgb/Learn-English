@@ -435,7 +435,7 @@
                     </div>
                     <div>
                         <h3 id="checkout-modal-title" class="text-lg font-black">إتمام الدفع — Yalla English VIP</h3>
-                        <p class="text-xs text-indigo-200">فودافون كاش • إنستا باي • بطاقة بنكية • فوري</p>
+                        <p class="text-xs text-indigo-200">فودافون كاش فقط • تأكيد يدوي عبر واتساب</p>
                     </div>
                 </div>
                 <button type="button" data-action="close-modals" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white" aria-label="إغلاق">
@@ -476,11 +476,8 @@
 
                     <div>
                         <label class="block text-xs font-black text-slate-500 mb-2">2. وسيلة الدفع</label>
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                            <button type="button" data-action="pay-method" data-method="wallet" id="pay-tab-wallet" class="p-2.5 rounded-xl border-2 border-navy-900 bg-navy-900 text-white font-extrabold text-xs">فودافون كاش</button>
-                            <button type="button" data-action="pay-method" data-method="instapay" id="pay-tab-instapay" class="p-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs">إنستا باي</button>
-                            <button type="button" data-action="pay-method" data-method="card" id="pay-tab-card" class="p-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs">بطاقة بنكية</button>
-                            <button type="button" data-action="pay-method" data-method="fawry" id="pay-tab-fawry" class="p-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs">فوري</button>
+                        <div class="grid grid-cols-1 gap-2">
+                            <button type="button" data-action="pay-method" data-method="wallet" id="pay-tab-wallet" class="p-3 rounded-xl border-2 border-amber-500 bg-navy-900 text-white font-black text-xs text-center">فودافون كاش فقط (01050708651)</button>
                         </div>
                     </div>
 
@@ -497,29 +494,7 @@
                         <input type="tel" id="wallet-sender-input" placeholder="رقم المحفظة المحوّل منها (010...)" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-en text-sm font-bold text-right">
                     </div>
 
-                    <div id="pay-panel-instapay" class="pay-panel hidden bg-purple-50/50 p-4 rounded-2xl border border-purple-200 space-y-3">
-                        <div class="bg-white p-3 rounded-xl border border-purple-200 flex items-center justify-between">
-                            <span id="merchant-instapay-ipa" class="font-en font-black text-sm text-purple-900">yallaenglish@instapay</span>
-                            <button type="button" data-action="copy-instapay" class="px-3 py-1.5 rounded-lg bg-purple-100 text-purple-900 text-xs font-extrabold">نسخ</button>
-                        </div>
-                        <input type="text" id="instapay-ref-input" placeholder="عنوان إنستا باي أو رقم العملية" class="w-full px-3.5 py-2.5 rounded-xl border border-purple-200 bg-white text-sm font-bold">
-                    </div>
-
-                    <div id="pay-panel-card" class="pay-panel hidden bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2.5">
-                        <input type="text" id="card-number-input" maxlength="19" placeholder="رقم البطاقة (16 رقم)" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white font-en text-sm font-bold text-right">
-                        <div class="grid grid-cols-2 gap-2">
-                            <input type="text" id="card-expiry-input" maxlength="5" placeholder="MM/YY" dir="ltr" class="px-3 py-2 rounded-xl border border-slate-300 bg-white font-en text-xs font-bold text-center">
-                            <input type="password" id="card-cvv-input" maxlength="4" placeholder="CVV" dir="ltr" class="px-3 py-2 rounded-xl border border-slate-300 bg-white font-en text-xs font-bold text-center">
-                        </div>
-                    </div>
-
-                    <div id="pay-panel-fawry" class="pay-panel hidden bg-amber-50/70 p-4 rounded-2xl border border-amber-300 space-y-2">
-                        <div class="bg-white p-3 rounded-xl border border-amber-300 flex items-center justify-between">
-                            <span id="fawry-ref-code" class="font-en font-black text-lg text-navy-900">9482 7105 33</span>
-                            <button type="button" data-action="copy-fawry" class="px-3 py-1.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-extrabold">نسخ</button>
-                        </div>
-                    </div>
-                </div>
+</div>
 
                 <div class="lg:col-span-5 p-6 bg-slate-50 flex flex-col justify-between space-y-5">
                     <div class="space-y-4">
@@ -618,9 +593,8 @@
                     <div class="bg-white p-4 rounded-2xl border"><span class="text-xs text-slate-500 font-bold">مشتركو VIP</span><div id="admin-vip-users" class="font-en text-2xl font-black text-amber-500 mt-1">0</div></div>
                 </div>
                 <div class="bg-white p-5 rounded-2xl border space-y-3">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="grid grid-cols-1 gap-3">
                         <input type="text" id="owner-wallet-setting" dir="ltr" placeholder="رقم فودافون كاش" class="px-3.5 py-2 rounded-xl border font-en text-sm font-bold text-right">
-                        <input type="text" id="owner-instapay-setting" dir="ltr" placeholder="عنوان إنستا باي" class="px-3.5 py-2 rounded-xl border font-en text-sm font-bold text-right">
                     </div>
                     <button type="button" data-action="save-owner-settings" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-black text-xs">حفظ إعدادات الاستلام</button>
                 </div>
@@ -861,7 +835,7 @@
 
         function selectPayMethod(method) {
             state.paymentMethod = method;
-            ['wallet', 'instapay', 'card', 'fawry'].forEach(function (m) {
+            ['wallet'].forEach(function (m) {
                 var tab = document.getElementById('pay-tab-' + m);
                 var panel = document.getElementById('pay-panel-' + m);
                 if (tab) tab.className = m === method ? 'p-2.5 rounded-xl border-2 border-navy-900 bg-navy-900 text-white font-extrabold text-xs' : 'p-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-extrabold text-xs';
@@ -902,7 +876,7 @@
                 name: name,
                 phone: phone,
                 planLabel: planLabel,
-                method: state.paymentMethod.toUpperCase(),
+                method: 'VODAFONE CASH',
                 amount: pricing.total,
                 date: new Date().toLocaleDateString('ar-EG')
             };
@@ -1131,10 +1105,8 @@
                 var m = readJSON('ye_vip_member_v3', null); if (m && m.unlocked) { state.currentUser = { id: 'VIP-GUEST', name: 'مشترك VIP', email: 'vip@local', phone: '', isVip: true, code: m.code }; writeJSON('ye_current_user', state.currentUser); renderMembership(); renderLessons(); renderDialogue(); } toast('تم تسجيل الخروج — اشتراكك المدفوع محفوظ على هذا المتصفح.');
             } else if (action === 'save-owner-settings') {
                 state.owner.wallet = (document.getElementById('owner-wallet-setting').value || state.owner.wallet).trim();
-                state.owner.instapay = (document.getElementById('owner-instapay-setting').value || state.owner.instapay).trim();
                 writeJSON('ye_owner', state.owner);
                 document.getElementById('merchant-wallet-num').textContent = state.owner.wallet;
-                document.getElementById('merchant-instapay-ipa').textContent = state.owner.instapay;
                 toast('تم حفظ إعدادات الاستلام.');
             } else if (action === 'toggle-timer') {
                 toggleTimer();
@@ -1237,7 +1209,6 @@
 
         // Initial render
         document.getElementById('merchant-wallet-num').textContent = state.owner.wallet;
-        document.getElementById('merchant-instapay-ipa').textContent = state.owner.instapay;
         renderMembership();
         renderWord();
         renderLessons();
